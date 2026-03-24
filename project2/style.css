@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #bfbfbf;
+  margin: 0;
+}
+
+/* Navbar */
+nav {
+  background: #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* Main box */
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: #9e9e9e;
+  padding: 20px;
+}
+
+/* Inputs */
+label {
+  display: inline-block;
+  width: 120px;
+}
+
+input {
+  width: 180px;
+  padding: 5px;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 6px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* BMI guide */
+.weight-guide {
+  margin-top: 20px;
+}
+
+.weight-guide p {
+  margin: 5px 0;
+}

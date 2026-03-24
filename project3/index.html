@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Local Time</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+        background-color: #212121;
+        color:#fff;
+        margin: 0;
+    }
+    nav {
+        background-color: #cfcfcf;
+        padding: 10px;
+        text-align: center;
+    }
+    nav a {
+        background-color: #e6e6e6;
+        padding: 6px 20px;
+        margin: 0 8px;
+        border: 1px solid #888;
+        color: balck;
+        display: inline-block;
+    }
+    nav a:hover{
+        background-color: #d4d4d4;
+    }
+    .center{
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    #clock {
+        font-size: 40px;
+        background-color: orange;
+        padding: 20px 50px;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+   <nav>
+     <a href="/" aria-current="page">Home</a>
+  <a target="_blank" href="https://www.youtube.com/@chaiaurcode">
+    Youtube channel</a>
+   </nav>
+<div class=" center">
+  <div id="banner"><span>your local time</span></div>
+  <div id="clock"></div>
+</div>
+<script src="chaiaurcode3.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Events</title>
+</head>
+<body style="background-color: #414141; color:aliceblue;">
+    <h2>Amazing image</h2>
+    <div>
+        <ul id="images">
+            <li><img width="200px" id="photoshop"
+            src="https://images.pexels.com/photos/36105025/pexels-photo-36105025.jpeg"> 
+            </li>
+            <li><img width="200px" id="japan"
+            src="https://images.pexels.com/photos/35065724/pexels-photo-35065724.jpeg" alt="">
+            </li>
+            <li><img width="200px" id="breakfast"
+            src="https://images.pexels.com/photos/36119063/pexels-photo-36119063.jpeg" >
+            </li>
+            <li><img width="200px" id="lunch"
+            src="https://images.pexels.com/photos/36119063/pexels-photo-36119063.jpeg" >
+            </li>     
+            <li><a style="color: aliceblue;" href="https://google.com" id="google">google</a></li> 
+        </ul>
+    </div>
+</body>
+<script>
+    // document.getElementById('images').addEventListener('click', function(e){
+    //    console.log("clicked inside the ul");
+    // }, false)
+    
+    // document.getElementById('japan').addEventListener('click', function(e){
+    //    console.log("japan clicked");
+    //    e.stopPropagation()
+    // }, false)
+
+    // document.getElementById('google').addEventListener
+    // ('click', function(e){
+    //     e.preventDefault();
+    //     console.log("google clicked");
+    // }, false)
+
+    document.querySelector('#images').addEventListener
+    ('click', function(e){
+       console.log(e.target.tagName);
+       if(e.target.tagName === 'IMG'){
+         let removeIt = e.target.parentNode
+       removeIt.remove()
+       }
+
+    }, false)
+</script>
+</html>
